@@ -111,11 +111,16 @@ clinical-ai-assistant/
 ## :framed_picture: Demo
 
 <p align="center">
-  <img src="screenshots/home.png" alt="Clinical AI Assistant Demo" width="500"/>
-  <br/>
-  <img src="screenshots/input.png" alt="Input" width="500"/>
-  <br/>
-  <img src="screenshots/output.png" alt="Output" width="500"/>
+  <img src="screenshots/home.png" width="500"/><br/>
+  <strong>Home screen of the Clinical AI Assistant</strong><br/><br/>
+
+<p align="center">
+  <img src="screenshots/input.png" width="500"/><br/>
+  <strong>User input interface</strong><br/><br/>
+
+<p align="center">
+  <img src="screenshots/output.png" width="500"/><br/>
+  <strong>Generated AI output</strong>
 </p>
 
 ---
