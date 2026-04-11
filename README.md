@@ -115,7 +115,7 @@ clinical-ai-assistant/
   <br/>
   <img src="screenshots/input.png" alt="Input" width="500"/>
   <br/>
-  <img src="assets/output.png" alt="Output" width="500"/>
+  <img src="screenshots/output.png" alt="Output" width="500"/>
 </p>
 
 ---
