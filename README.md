@@ -6,7 +6,7 @@
 
 ## :rocket: Project Overview
 
-This project is an **AI-powered clinical note analysis tool** that processes unstructured medical text to:
+This project is an **AI-powered clinical note analysis tool** that demonstrates how machine learning can be applied to unstructured text data in a healthcare-inspired classification task to:
 
    - Extract key symptoms using rule-based NLP  
    - Predict patient risk level using a machine learning model  
@@ -29,7 +29,7 @@ Uses a trained Logistic Regression model to classify patient risk as High or Low
 Displays prediction confidence to provide transparency into model decisions  
 
 - :desktop_computer: Interactive Streamlit UI  
-Simple and intuitive interface for real-time analysis  
+Clean and interactive interface for real-time inference
 
 - :gear: End-to-End ML Pipeline  
 Includes data processing, training, evaluation, and deployment  
@@ -39,9 +39,9 @@ Includes data processing, training, evaluation, and deployment
 ## :hammer_and_wrench: Tech Stack
 
 - Python  
-- Streamlit  
 - pandas  
 - scikit-learn  
+- Streamlit  
 - CountVectorizer (NLP)  
 - Logistic Regression  
 
@@ -66,7 +66,7 @@ Includes data processing, training, evaluation, and deployment
 
 ---
 
-## :bar_chart: Model Performace
+## :bar_chart: Model Performance
 
 - **Model**: Logistic Regression
 - **Accuracy**: ~83%
@@ -138,9 +138,12 @@ streamlit run app.py
 ```
 ---
 
-## :pushpin: Project Summary
+## :bulb: Key Learning
 
-This project demonstrates an end-to-end machine learning workflow applied to clinical text classification, including data preprocessing, feature extraction, model training, evaluation, and deployment in a Streamlit application.
+- Building a supervised machine learning model for text classification  
+- Converting text data into numerical features using CountVectorizer  
+- Training and evaluating classification models using scikit-learn  
+- Designing and deploying a simple ML-powered web application  
 
 ---
 
