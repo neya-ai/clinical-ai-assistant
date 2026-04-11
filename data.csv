@@ -1,0 +1,30 @@
+note,risk
+"patient has fever and cough",High
+"severe shortness of breath and fatigue",High
+"mild fatigue only",Low
+"patient reports cough",Low
+"fever and fatigue present",High
+"no symptoms, routine check",Low
+"shortness of breath",Low
+"fever cough fatigue",High
+"feeling tired but no other symptoms",Low
+"breathing difficulty and high fever",High
+"mild cough and slight fatigue",High
+"high fever and coughing",High
+"persistent cough and fever for 3 days",High
+"high fever and breathing difficulty",High
+"shortness of breath and chest tightness",High
+"patient reports mild cough",Low
+"slight fatigue after work",Low
+"occasional cough",Low
+"fever and fatigue for 2 days",High
+"no symptoms, healthy",Low
+"mild fever and fatigue",High
+"severe cough and high fever",High
+"fever, cough, and fatigue",High
+"feeling well, no symptoms",Low
+"shortness of breath and fatigue",High
+"mild cough and no fever",Low
+"high fever and severe fatigue",High
+"occasional fatigue",Low
+"fever and shortness of breath",High
